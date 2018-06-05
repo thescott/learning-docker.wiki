@@ -1,0 +1,8 @@
+Here I go starting at what I feel is the begining.  After a fresh install of Docker, you will have no images or containers.  The following is an example of how to pull, run and interact with a container.  
+
+```
+$ docker container run --name sillyname -it alpine:latest sh
+```
+
+Now I will break down the command docker is the start of our command followed by container run.  To run (start) a container docker needs more information on how to do that.  I started with naming the container to be built.  Because I am creative, I've called it sillyname.  After the name is -it, this allows you to interact with the container that is started.  The image to use is , and its tag is latest.  Finally, sh is a reference to use the shell of the Linux container.  
+
