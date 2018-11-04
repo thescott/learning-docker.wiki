@@ -12,3 +12,17 @@ I started with naming the container to be built.  Because I am creative, I've ca
 ![](https://github.com/thescott/learning-docker/blob/master/Screen%20Shot%202018-06-05%20at%204.20.28%20PM.png?raw=true)
 
 If everything worked properly you should see something like the above screenshot.  
+
+There's a an entire world of commands you could use in place of **sh** here's one example to figure out what user docker is running as 
+```
+$ docker container run --name sillyname -it alpine:latest whoami
+```
+If all goes well you should see something like 
+```
+Unable to find image 'alpine:latest' locally
+latest: Pulling from library/alpine
+4fe2ade4980c: Pull complete
+Digest: sha256:621c2f39f8133acb8e64023a94dbdf0d5ca81896102b9e57c0dc184cadaf5528
+Status: Downloaded newer image for alpine:latest
+root
+```
