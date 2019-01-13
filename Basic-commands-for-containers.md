@@ -3,7 +3,7 @@
 ```
 $ docker container ls 
 ```
-Lists containers on your machine 
+Lists running containers on your machine adding -a shows stopped containers 
 
 ```
 $ docker container run --name sillyname -it alpine:latest sh
