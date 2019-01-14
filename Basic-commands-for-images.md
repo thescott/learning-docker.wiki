@@ -32,3 +32,5 @@ $ docker image ls -q
 1d9c17228a9e
 3f53bb00af94
 ```
+
+# Trying to remove an image that is in use by a container can and will cause errors/problems 
